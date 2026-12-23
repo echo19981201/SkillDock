@@ -1,0 +1,2 @@
+11a5042bb3f694a4fd5068114ea0a292357c38ddc94e1fc89437253ef32e53f4  SkillDock-Setup-1.0.0-beta.1.exe
+f08c688f31d1c9019796ffa1c3b7451b848a9564ffaa28f34071a0d9019ee076  SkillDock-1.0.0-beta.1-Windows-x64.zip
